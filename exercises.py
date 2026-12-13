@@ -10,8 +10,8 @@ def c_to_f(celsius):
 
     Example: c_to_f(100) -> 212.0
     """
-    # TODO
-    raise NotImplementedError
+def c_to_f(celsius):
+    return celsius * 9 / 5 + 32
 
 
 def f_to_c(fahrenheit):
@@ -19,8 +19,8 @@ def f_to_c(fahrenheit):
 
     Example: f_to_c(32) -> 0.0
     """
-    # TODO
-    raise NotImplementedError
+def f_to_c(fahrenheit):
+    return (fahrenheit - 32) * 5 / 9
 
 
 def receipt_total(subtotal, tax_rate, tip_rate):
@@ -31,8 +31,10 @@ def receipt_total(subtotal, tax_rate, tip_rate):
 
     Example: receipt_total(100, 0.08, 0.15) -> 123.0
     """
-    # TODO
-    raise NotImplementedError
+def receipt_total(subtotal, tax_rate, tip_rate):
+    tax = subtotal * tax_rate
+    tip = subtotal * tip_rate
+    return round(subtotal + tax + tip, 2)
 
 
 def initials(full_name):
@@ -42,8 +44,11 @@ def initials(full_name):
 
     Example: initials("Rene Kouakou") -> "R.K."
     """
-    # TODO
-    raise NotImplementedError
+def initials(full_name):
+    result = ""
+    for name in full_name.split():
+        result += f"{name[0].upper()}."
+    return result
 
 
 def reverse_word(word):
@@ -51,8 +56,14 @@ def reverse_word(word):
 
     Example: reverse_word("python") -> "nohtyp"
     """
-    # TODO
-    raise NotImplementedError
+def reverse_word(word):
+    return word[::-1]
+def count_vowels(text):
+    count = 0
+    for letter in text.lower():
+        if letter in "aeiou":
+            count += 1
+    return count
 
 
 def count_vowels(text):
@@ -62,5 +73,8 @@ def count_vowels(text):
 
     Example: count_vowels("Hello") -> 2
     """
-    # TODO
-    raise NotImplementedError
+    count = 0
+    for letter in text.lower():
+        if letter in "aeiou":
+            count += 1
+    return count
